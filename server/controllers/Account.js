@@ -5,9 +5,7 @@ const loginPage = (req, res) => {
     res.render('login');
 };
 
-const signupPage = (req, res) => {
-    res.render('signup');
-};
+
 
 const logout = (req, res) => {
     // The destroy function will remove a user’s session.
@@ -67,7 +65,6 @@ const signup = async (req, res) => {
 
 module.exports = {
     loginPage,
-    signupPage,
     logout,
     login,
     signup,
