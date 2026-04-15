@@ -20,6 +20,12 @@ const DomoSchema = new mongoose.Schema({
     required: true,
     ref: 'Account'
   },
+  level: {
+    type: Number,
+    min: 1,
+    required: true,
+    default: 1
+  },
   createdData: {
     type: Date,
     default: Date.now
@@ -29,6 +35,7 @@ const DomoSchema = new mongoose.Schema({
 DomoSchema.statics.toAPI = doc => ({
   name: doc.name,
   age: doc.age,
+  level: doc.level
 });
 
 const DomoModel = mongoose.model('Domo', DomoSchema);
